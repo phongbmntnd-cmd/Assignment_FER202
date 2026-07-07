@@ -1,0 +1,114 @@
+{
+    "questions": [
+        {
+            "id": 1,
+            "question": "Chose the correct answer:",
+            "options": [
+                "A.She don't like coffee",
+                "B.She does't like coffee",
+                "C.She isn't like coffee",
+                "D.She aren't like coffee"
+            ],
+            "answer": "B.She does't like coffee",
+            "level": "easy"
+        },
+        {
+            "id": 2,
+            "question": "What is the past tense of 'go'?",
+            "options": [
+                "A.goed",
+                "B.went",
+                "C.gone",
+                "D.going"
+            ],
+            "answer": "B.went",
+            "level": "easy"
+        },
+        {
+            "id": 3,
+            "question": "Choose the synonym of 'happy':",
+            "options": [
+                "A.sad",
+                "B.angry",
+                "C.joyful",
+                "D.tired"
+            ],
+            "answer": "C.joyful",
+            "level": "medium"
+        },
+        {
+            "id": 4,
+            "question": "'I ___ to school every day.' Choose the correct word:",
+            "options": [
+                "A.go",
+                "B.goes",
+                "C.going",
+                "D.went"
+            ],
+            "answer": "A.go",
+            "level": "easy"
+        },
+        {
+            "id": 5,
+            "question": "Choose the correct preposition: 'She is interested ___ music.'",
+            "options": [
+                "A.on",
+                "B.in",
+                "C.at",
+                "D.with"
+            ],
+            "answer": "B.in",
+            "level": "medium"
+        }
+    ],
+    "users": [
+        {
+            "id": 1,
+            "username": "user1",
+            "password": "123123",
+            "role": "user"
+        },
+        {
+            "id": 2,
+            "username": "admin1",
+            "password": "123123",
+            "role": "admin"
+        }
+    ],
+    "results": [
+        {
+            "id": 1,
+            "userId": 1,
+            "score": 4,
+            "totalQuestions": 5,
+            "date": "2026-07-07 08:30",
+            "answers": [
+                {
+                    "questionId": 1,
+                    "selected": "B.She does't like coffee",
+                    "check": "true"
+                },
+                {
+                    "questionId": 2,
+                    "selected": "B.went",
+                    "check": true
+                },
+                {
+                    "questionId": 3,
+                    "selected": "C.joyful",
+                    "check": true
+                },
+                {
+                    "questionId": 4,
+                    "selected": "A.go",
+                    "check": true
+                },
+                {
+                    "questionId": 5,
+                    "selected": "C.at",
+                    "check": false
+                }
+            ]
+        }
+    ]
+}
